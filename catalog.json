@@ -1,0 +1,316 @@
+{
+  "verifiedAt": "2026-12-25",
+  "publisher": "benthepythondev0",
+  "publisherUrl": "https://rapidapi.com/user/benthepythondev0",
+  "totalPublicApis": 818,
+  "hostedMcpUrl": "https://mcp.rapidapi.com/",
+  "relatedPlatformUrl": "https://listingrail.com/",
+  "apis": [
+    {
+      "slug": "socialblade-scraper",
+      "apiId": "api_7bf97274-7870-4f09-ac03-b9ca0f747967",
+      "name": "SocialBlade Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/socialblade-scraper",
+      "apiHost": "socialblade-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 287,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 19.0,
+      "proPlanRequests": 1700,
+      "proPerRequestUsd": 0.011176,
+      "mppUsdcAmount": "0.025000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 25,
+      "sampleInput": {
+        "profileUrls": [
+          {
+            "url": "https://www.youtube.com/@mkbhd"
+          },
+          {
+            "url": "https://www.tiktok.com/@khaby.lame"
+          }
+        ],
+        "maxProfiles": 2,
+        "trackHistory": true
+      }
+    },
+    {
+      "slug": "tiktok-profile-scraper2",
+      "apiId": "api_029400eb-6261-4702-9278-65a4fd5b09c8",
+      "name": "TikTok Profile Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/tiktok-profile-scraper2",
+      "apiHost": "tiktok-profile-scraper2.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 218,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 14.99,
+      "proPlanRequests": 2600,
+      "proPerRequestUsd": 0.005765,
+      "mppUsdcAmount": "0.015000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 40,
+      "sampleInput": {
+        "preset": "none",
+        "profiles": [
+          "nasa"
+        ],
+        "maxProfiles": 3
+      }
+    },
+    {
+      "slug": "instagram-profile-scraper10",
+      "apiId": "api_80df4e1e-99fc-42b4-baab-bc0ba3076e2b",
+      "name": "Instagram Profile Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/instagram-profile-scraper10",
+      "apiHost": "instagram-profile-scraper10.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 216,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 19.0,
+      "proPlanRequests": 5000,
+      "proPerRequestUsd": 0.0038,
+      "mppUsdcAmount": "0.010000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 60,
+      "sampleInput": {
+        "usernames": [
+          "natgeo",
+          "nasa"
+        ]
+      }
+    },
+    {
+      "slug": "instagram-posts-scraper",
+      "apiId": "api_a6242665-1ab0-4ecd-900c-62ad8c3cdbbd",
+      "name": "Instagram Posts Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/instagram-posts-scraper",
+      "apiHost": "instagram-posts-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 183,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 19.0,
+      "proPlanRequests": 120,
+      "proPerRequestUsd": 0.158333,
+      "mppUsdcAmount": "0.200000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 3,
+      "sampleInput": {
+        "usernames": [
+          "natgeo"
+        ],
+        "maxResults": 10
+      }
+    },
+    {
+      "slug": "threads-profile-scraper",
+      "apiId": "api_bc88788b-295a-45be-84b9-a2f9f612e9f5",
+      "name": "Threads Profile Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/threads-profile-scraper",
+      "apiHost": "threads-profile-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 129,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 19.0,
+      "proPlanRequests": 2226,
+      "proPerRequestUsd": 0.008535,
+      "mppUsdcAmount": "0.020000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 30,
+      "sampleInput": {
+        "usernames": [
+          "natgeo",
+          "nasa"
+        ]
+      }
+    },
+    {
+      "slug": "youtube-channel-videos-scraper",
+      "apiId": "api_53b94aab-ee21-4548-a883-fd16ed9b2424",
+      "name": "YouTube Channel Videos Scraper",
+      "category": "Data",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/youtube-channel-videos-scraper",
+      "apiHost": "youtube-channel-videos-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 115,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 19.0,
+      "proPlanRequests": 5900,
+      "proPerRequestUsd": 0.00322,
+      "mppUsdcAmount": "0.010000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 60,
+      "sampleInput": {
+        "channelIds": [
+          "@NASA"
+        ],
+        "maxResults": 10
+      }
+    },
+    {
+      "slug": "youtube-video-metadata-scraper",
+      "apiId": "api_bb8f796f-5427-4b00-b1a1-377f1d75c7aa",
+      "name": "YouTube Video Metadata Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/youtube-video-metadata-scraper",
+      "apiHost": "youtube-video-metadata-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 112,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 9.99,
+      "proPlanRequests": 1950,
+      "proPerRequestUsd": 0.005123,
+      "mppUsdcAmount": "0.015000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 40,
+      "sampleInput": {
+        "videoUrls": [
+          "https://www.youtube.com/watch?v=K5KVEU3aaeQ"
+        ]
+      }
+    },
+    {
+      "slug": "x-twitter-profile-scraper",
+      "apiId": "api_2fe29dfe-a7db-45d8-96ca-380bf8f9f95c",
+      "name": "X (Twitter) Profile Scraper",
+      "category": "Social",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/x-twitter-profile-scraper",
+      "apiHost": "x-twitter-profile-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 102,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 9.99,
+      "proPlanRequests": 1950,
+      "proPerRequestUsd": 0.005123,
+      "mppUsdcAmount": "0.015000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 40,
+      "sampleInput": {
+        "handles": [
+          "NASA",
+          "https://x.com/elonmusk"
+        ],
+        "maxItems": 10
+      }
+    },
+    {
+      "slug": "meta-ad-library-scraper",
+      "apiId": "api_fddc2b53-b232-4326-bf31-89abb914d360",
+      "name": "Meta Ad Library Scraper: Facebook & Instagram Ads",
+      "category": "Advertising",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/meta-ad-library-scraper",
+      "apiHost": "meta-ad-library-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 5,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 14.99,
+      "proPlanRequests": 1500,
+      "proPerRequestUsd": 0.009993,
+      "mppUsdcAmount": "0.025000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 25,
+      "sampleInput": {
+        "keyword": "Nike",
+        "country": "US",
+        "activeStatus": "active",
+        "maxResults": 20
+      }
+    },
+    {
+      "slug": "linkedin-jobs-scraper4",
+      "apiId": "api_10fc1940-ef1f-417e-b52c-b9944b9c2f79",
+      "name": "LinkedIn Jobs Scraper",
+      "category": "Jobs",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/linkedin-jobs-scraper4",
+      "apiHost": "linkedin-jobs-scraper4.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 3,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 4.99,
+      "proPlanRequests": 377,
+      "proPerRequestUsd": 0.013236,
+      "mppUsdcAmount": "0.030000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 20,
+      "sampleInput": {
+        "keywords": "python",
+        "location": "Berlin, Germany",
+        "maxResults": 10
+      }
+    },
+    {
+      "slug": "zillow-search-scraper1",
+      "apiId": "api_a207c29c-69c6-4b8d-bf33-cf08d5939dfe",
+      "name": "Zillow Search Scraper",
+      "category": "Real Estate",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/zillow-search-scraper1",
+      "apiHost": "zillow-search-scraper1.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 2,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 9.99,
+      "proPlanRequests": 3333,
+      "proPerRequestUsd": 0.002997,
+      "mppUsdcAmount": "0.010000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 60,
+      "sampleInput": {
+        "locations": [
+          "Austin, TX"
+        ],
+        "listingType": "forSale",
+        "maxResults": 10
+      }
+    },
+    {
+      "slug": "craigslist-real-estate-scraper",
+      "apiId": "api_728fc72c-bdd8-46f9-a012-4e42d23278f8",
+      "name": "Craigslist Real Estate Scraper",
+      "category": "Real Estate",
+      "hubUrl": "https://rapidapi.com/benthepythondev0/api/craigslist-real-estate-scraper",
+      "apiHost": "craigslist-real-estate-scraper.p.rapidapi.com",
+      "method": "POST",
+      "route": "/",
+      "subscriptionsCount": 1,
+      "freeRequestsPerMonth": 10,
+      "proPlanUsd": 24.99,
+      "proPlanRequests": 124,
+      "proPerRequestUsd": 0.201532,
+      "mppUsdcAmount": "0.250000",
+      "mppStripeAmount": "0.50",
+      "defaultCallsIncluded": 1,
+      "stripeBatchCallsIncluded": 2,
+      "sampleInput": {
+        "city": "sfbay",
+        "category": "apa",
+        "maxListings": 10
+      }
+    }
+  ]
+}

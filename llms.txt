@@ -1,0 +1,21 @@
+# RapidAPI MPP Gateway
+
+> Open-source Machine Payments Protocol (MPP) HTTP 402 and MCP JSON-RPC -32042 payment gateway for 12 live benthepythondev0 RapidAPI APIs, supporting Tempo USDC micropayments and Stripe Shared Payment Tokens (SPT).
+
+Note: llms.txt is a curated machine-readable repository map; Google Search does not use it as a ranking signal.
+
+## Core Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/README.md): Protocol overview, 12 verified RapidAPI APIs (checked 2026-12-25), quickstart, and architecture.
+- [catalog.json](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/catalog.json): 12 live benthepythondev0 RapidAPI APIs with hosts, BASIC/PRO plans, sample inputs, and MPP Tempo USDC / Stripe SPT offers.
+- [src/mpp.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/src/mpp.mjs): IETF Payment HTTP Authentication Scheme (draft-httpauth-payment) challenge, HMAC-SHA256 binding, replay guard, and MCP -32042 helpers.
+- [src/rapidapi.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/src/rapidapi.mjs): Upstream RapidAPI HTTP client forwarding X-RapidAPI-Key and X-RapidAPI-Host to <slug>.p.rapidapi.com.
+- [src/http_server.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/src/http_server.mjs): HTTP 402 gateway serving /health, /openapi.json, /v1/apis, /llms.txt, and POST /v1/apis/{slug}/call.
+- [src/mcp_server.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/src/mcp_server.mjs): Stdio MCP JSON-RPC 2.0 server implementing draft-payment-transport-mcp (-32042, _meta["org.paymentauth/credential"], _meta["org.paymentauth/receipt"]).
+- [src/openapi.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/src/openapi.mjs): OpenAPI 3.1 generator with x-payment-info offers for MPPScan and mpp.dev discovery.
+- [python/rapidapi_mpp_gateway.py](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/python/rapidapi_mpp_gateway.py): Zero-dependency Python challenge builder and WWW-Authenticate: Payment parser.
+- [examples/mppx-server.mjs](https://raw.githubusercontent.com/benthepythondev00/rapidapi-mpp-gateway/main/examples/mppx-server.mjs): Official mppx/server example wiring Stripe SPT and Tempo USDC in front of RapidAPI.
+
+## Live Publisher Surfaces
+- [RapidAPI Provider Profile](https://rapidapi.com/user/benthepythondev0): All 818 public benthepythondev0 RapidAPI APIs with free BASIC and paid PRO/ULTRA/MEGA tiers.
+- [RapidAPI Hosted MCP](https://mcp.rapidapi.com/): Managed remote MCP server for RapidAPI listings.
+- [Listingrail Unified Real Estate API](https://listingrail.com/): Direct 24-portal real estate listings API, monitors, and bulk data feeds.

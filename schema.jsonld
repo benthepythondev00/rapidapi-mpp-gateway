@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "RapidAPI MPP Gateway",
+      "description": "Open-source Machine Payments Protocol (MPP) HTTP 402 and MCP JSON-RPC -32042 payment gateway for 12 verified benthepythondev0 RapidAPI APIs supporting Stripe Shared Payment Tokens (SPT) and Tempo USDC stablecoin rails.",
+      "codeRepository": "https://github.com/benthepythondev00/rapidapi-mpp-gateway",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js 20+",
+        "Python 3.10+"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev0",
+        "url": "https://rapidapi.com/user/benthepythondev0"
+      },
+      "isBasedOn": [
+        "https://mpp.dev/",
+        "https://rapidapi.com/user/benthepythondev0"
+      ]
+    },
+    {
+      "@type": "WebAPI",
+      "name": "RapidAPI MPP Gateway HTTP 402 API",
+      "description": "OpenAPI 3.1 discovery and HTTP 402 WWW-Authenticate: Payment gateway wrapping 12 live benthepythondev0 RapidAPI APIs across social media, real estate, advertising, and jobs for autonomous AI agents.",
+      "documentation": "https://github.com/benthepythondev00/rapidapi-mpp-gateway#readme",
+      "provider": {
+        "@type": "Organization",
+        "name": "Listingrail",
+        "url": "https://listingrail.com/"
+      }
+    }
+  ]
+}
